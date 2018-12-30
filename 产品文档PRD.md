@@ -1,22 +1,22 @@
 PRD1：理论加值
 
-    前端产品使用了平静技术设计原则为产品本身进行了核心价值的加值
+    前端产品使用了游戏化设计思维为产品本身进行了核心价值的加值
 
-    该功能在前端产品文档 1. 观看直播 1.1观看直播-语音评论
+    该功能在前端产品文档 1. 智能养宠 1.1观看直播-语音评论
 
-    该功能的平静技术设计原则体现在：
-
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+    该功能的游戏化思维体现在：
+传统的智能穿戴设备与APP的一体化结合只是简单提供功能开启与查看的界面设计，智能养宠则通过宠物养成的游戏形式，结合智能喂养，智能监控数据，生产一个虚拟宠物界面，以游戏化的形式完成一系列的宠物日常需求。
 
     该功能为核心功能，判断原因为：
+本产品定位是基于智能穿戴设备生产的宠物虚拟社区，游戏化养宠更能主让用户的养宠日常更为方便，有趣。并且虚拟爱宠物可能反应宠物生命体征，让数据展现更客观。因此能够达成产品核心目标，且因为该设计原则使产品与竞品（有宠APP）产生区别
 
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-
-因此能够达成产品核心目标，且因为该设计原则使产品与竞品产生区别
 PRD2：前端产品信息设计
 
 1.产品架构图
-
+[产品功能框架图](http://naotu.baidu.com/file/6cc04913c804d7d82353456736e9c8c4?token=1119636e7b083975 )
+http://naotu.baidu.com/file/6cc04913c804d7d82353456736e9c8c4?token=1119636e7b083975 
+[产品信息框架图](http://naotu.baidu.com/file/9d04ba6da01958eb42fc26aaa39e08f8?token=eb7613d4e2d224c4)
+http://naotu.baidu.com/file/9d04ba6da01958eb42fc26aaa39e08f8?token=eb7613d4e2d224c4
 2.总流程图
 
 3.观看者-流程图
