@@ -18,7 +18,7 @@
 ## 2.总流程图
 * [核心功能使用流程图](https://zhihaopy.github.io/APP_team/#g=1&p=%E6%A0%B8%E5%BF%83%E5%8A%9F%E8%83%BD%E4%BD%BF%E7%94%A8%E6%B5%81%E7%A8%8B%E5%9B%BE)
 * [宠物运动-流程图](https://zhihaopy.github.io/APP_team/#g=1&p=%E5%AE%A0%E7%89%A9%E8%BF%90%E5%8A%A8)
-* [设备连接-流程图[(https://zhihaopy.github.io/APP_team/#g=1&p=%E8%BF%9E%E6%8E%A5%E8%AE%BE%E5%A4%87)
+* [设备连接-流程图](https://zhihaopy.github.io/APP_team/#g=1&p=%E8%BF%9E%E6%8E%A5%E8%AE%BE%E5%A4%87)
 
 
 PRD3：CMS产品信息设计
