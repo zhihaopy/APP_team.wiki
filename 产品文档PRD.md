@@ -1,7 +1,7 @@
 # PRD1：理论加值
 ## 前端产品使用了游戏化设计思维为产品本身进行了核心价值的加值
-* 该功能在前端产品文档 ：[智能养宠] (https://zhihaopy.github.io/APP_team/#g=1&p=%E9%A6%96%E9%A1%B5%EF%BC%88%E9%BB%98%E8%AE%A4%EF%BC%89)
-  * [智能遛狗](https://zhihaopy.github.io/APP_team/#g=1&p=%E5%AE%A0%E7%89%A9%E8%BF%90%E5%8A%A8）
+* 该功能在前端产品文档 ：[智能养宠](https://zhihaopy.github.io/APP_team/#g=1&p=%E9%A6%96%E9%A1%B5%EF%BC%88%E9%BB%98%E8%AE%A4%EF%BC%89)
+  * [智能遛狗](https://zhihaopy.github.io/APP_team/#g=1&p=%E5%AE%A0%E7%89%A9%E8%BF%90%E5%8A%A8)
   * [智能喂养](https://zhihaopy.github.io/APP_team/#g=1&p=%E5%AE%A0%E7%89%A9%E5%96%82%E9%A3%9F)
 
 * 该功能的游戏化思维体现在：
@@ -12,14 +12,13 @@
 
 # PRD2：前端产品信息设计
 ## 1.产品架构图
-* [产品功能框架图](http://naotu.baidu.com/file/6cc04913c804d7d82353456736e9c8c4?token=1119636e7b083975 )
-http://naotu.baidu.com/file/6cc04913c804d7d82353456736e9c8c4?token=1119636e7b083975 
+* [产品功能框架图](http://naotu.baidu.com/file/6cc04913c804d7d82353456736e9c8c4?token=1119636e7b083975)
 * [产品信息框架图](http://naotu.baidu.com/file/9d04ba6da01958eb42fc26aaa39e08f8?token=eb7613d4e2d224c4)
-http://naotu.baidu.com/file/9d04ba6da01958eb42fc26aaa39e08f8?token=eb7613d4e2d224c4
+
 ## 2.总流程图
 * [核心功能使用流程图](https://zhihaopy.github.io/APP_team/#g=1&p=%E6%A0%B8%E5%BF%83%E5%8A%9F%E8%83%BD%E4%BD%BF%E7%94%A8%E6%B5%81%E7%A8%8B%E5%9B%BE)
-3.[宠物运动-流程图](https://zhihaopy.github.io/APP_team/#g=1&p=%E5%AE%A0%E7%89%A9%E8%BF%90%E5%8A%A8)
-4.[设备连接-流程图[(https://zhihaopy.github.io/APP_team/#g=1&p=%E8%BF%9E%E6%8E%A5%E8%AE%BE%E5%A4%87)
+* [宠物运动-流程图](https://zhihaopy.github.io/APP_team/#g=1&p=%E5%AE%A0%E7%89%A9%E8%BF%90%E5%8A%A8)
+* [设备连接-流程图[(https://zhihaopy.github.io/APP_team/#g=1&p=%E8%BF%9E%E6%8E%A5%E8%AE%BE%E5%A4%87)
 
 
 PRD3：CMS产品信息设计
