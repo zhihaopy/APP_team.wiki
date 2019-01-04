@@ -4,7 +4,7 @@
 
 * [项目MRD](https://github.com/zhihaopy/APP_team/blob/master/readme.md)
 
-* MRD2（小组）：github后台 [APP-team](https://github.com/zhihaopy/APP_team)[APP-CSM](https://github.com/zhihaopy/APP_CSM)
+* MRD2（小组）：github后台 [APP-team](https://github.com/zhihaopy/APP_team)[APP-CMS](https://github.com/zhihaopy/APP_CMS)
 
     已使用issue管理团队
 
