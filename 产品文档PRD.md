@@ -24,12 +24,13 @@ _# PRD1：理论加值_
 * [设备连接-流程图](https://zhihaopy.github.io/APP_team/#g=1&p=%E8%BF%9E%E6%8E%A5%E8%AE%BE%E5%A4%87)
 
 
-PRD3：CMS产品信息设计
+# PRD3：CMS产品信息设计
 
-1.产品架构图
+1.[产品架构图](https://zhihaopy.github.io/APP_CMS/#g=1&p=%E5%AE%83%E8%B6%A3cms%E5%90%8E%E5%8F%B0%E6%A1%86%E6%9E%B6%E5%9B%BE)
 
-2.角色权限图
-PRD4： 前端产品与CMS产品交互性
+2.[角色权限图](https://zhihaopy.github.io/APP_CMS/#g=1&p=%E5%AE%83%E8%B6%A3cms%E5%90%8E%E5%8F%B0%E6%9D%83%E9%99%90%E6%9E%B6%E6%9E%84%E5%9B%BE)
+
+# PRD4： 前端产品与CMS产品交互性
 
 _    前端产品与CMS产品具有3个_
 
