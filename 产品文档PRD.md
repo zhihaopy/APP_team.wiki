@@ -1,3 +1,5 @@
+[它趣原型稿](https://zhihaopy.github.io/APP_team/#g=1&p=它趣)
+
 # PRD1：理论加值
 ## 前端产品使用了平静化设计原则为产品本身进行了核心价值的加值
 1. [智能穿戴设备的电量提示](https://zhihaopy.github.io/APP_team/#g=1&p=%E9%A6%96%E9%A1%B5%EF%BC%88%E9%BB%98%E8%AE%A4%EF%BC%89)：当电量低于20%时，图标会变红，同时弹出提示窗口提醒用户宠物只能设备电量不足，需要即时充电。
